@@ -1,1 +1,1 @@
-Salle B
+Impossible d’initialiser le périphérique PRN
